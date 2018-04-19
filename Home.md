@@ -8,3 +8,5 @@ Initially, this project uses existing agent-based language, NetLogo, and Functio
 ## Original Idea (Snippets of email communication to participants)
 
 ## MicroService, Docker, Volumerize
+
+## Cluster Computing (), Quantum Computing ()
