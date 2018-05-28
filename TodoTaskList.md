@@ -6,7 +6,7 @@
 | ------------- |:-------------:| -----:|
 | 1.1. bitnami/mariadb数据库层次的数据还原      | 2018/5/25 | ✅✅✅|
 | 1.2. bitnami/mediawiki应用层次的数据还原     | 2018/5/25  | ✅✅✅|
-| 1.3. bitnami/mediawiki配置层次的数据还原 | 2018/5/29      | ✅✅✅ |
+| 1.3. bitnami/mediawiki配置层次的数据还原 | 2018/5/29      | ❌✅✅ |
 
 ## 2.Volumerize 针对 Mediawiki, Wordpress, Piwik微服务案例：
 
