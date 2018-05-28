@@ -1,10 +1,18 @@
-## 1.Wiki+指导完成分三个层次的Toyhouse.cc网站数据还原：
+## 1.写Wiki并指导完成分三个层次的Toyhouse.cc网站数据还原：
 
 ### 1.1. bitnami/mariadb数据库层次的数据还原；
 ### 1.2. bitnami/mediawiki应用层次的数据还原；
 ### 1.3. bitnami/mediawiki配置层次的数据还原；
 
 
-## 2. Volumerize 针对 Mediawiki, Wordpress, Piwik 三个微服务案例：
+## 2.写Wiki并指导Volumerize 针对 Mediawiki, Wordpress, Piwik微服务案例：
 
-## 3. 实现TensorCloud的Dock in Docker案例：
+### 2.1. Volumerize Mediawiki数据备份于还原；
+### 2.2. Volumerize Wordpress数据备份于还原；
+### 2.3. Volumerize Piwik数据备份于还原；
+
+
+## 3.写Wiki并指导基于TensorCloud的Dock in Docker案例：
+
+### 3.1.制作smartkit/tensor-cloud-dind基础镜像；
+### 3.2.制作smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例；
