@@ -8,6 +8,8 @@
 | 1.2. bitnami/mediawiki应用层次的数据还原     | 2018/5/25  | ✅✅✅|
 | 1.3. bitnami/mediawiki配置层次的数据还原 | 2018/5/29      | ❌✅✅ |
 
+@see: https://github.com/benkoo/TensorCloud/blob/master/Datasets/README.md
+
 ## 2.Volumerize 针对 Mediawiki, Wordpress, Piwik微服务案例：
 
 | Volumerize        |   预计完成时间         |  当前进度(代码,Wiki,指导) |
@@ -16,6 +18,7 @@
 | 2.2.Volumerize Wordpress数据备份于还原     | 2018/5/30  | |
 | 2.3.Volumerize Piwik数据备份于还原 | 2018/5/30      |  |
 
+@see:https://github.com/benkoo/TensorCloud/blob/master/Volumerize/README.md
 
 ## 3.基于TensorCloud的Dock in Docker案例：
 
@@ -24,3 +27,5 @@
 | 3.1.制作smartkit/tensor-cloud-dind基础镜像     | 2018/5/31 |✅✅|
 | 3.2.制作smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例     | 2018/5/31  |✅✅ |
 | 3.3.运行smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例 | 2018/5/30      |❌✅  |
+
+@see: https://github.com/benkoo/TensorCloud/blob/master/DockerInDocker/README.md
