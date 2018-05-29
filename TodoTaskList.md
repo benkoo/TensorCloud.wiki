@@ -6,17 +6,17 @@
 | ------------- |:-------------:| -----:|
 | 1.1. bitnami/mariadb数据库层次的数据还原      | 2018/5/25 | ✅✅✅|
 | 1.2. bitnami/mediawiki应用层次的数据还原     | 2018/5/25  | ✅✅✅|
-| 1.3. bitnami/mediawiki配置层次的数据还原 | 2018/5/29      | ❌✅✅ |
+| 1.3. bitnami/mediawiki配置层次的数据还原 | 2018/5/29      | ✅✅✅|
 
-WIKI: https://github.com/benkoo/TensorCloud/blob/master/Datasets/README.md
+WIKI: https://github.com/benkoo/TensorCloud/blob/master/Datasets/README.md ❌
 
 ## 2.Volumerize 针对 Mediawiki, Wordpress, Piwik微服务案例：
 
 | Volumerize        |   预计完成时间         |  当前进度(代码,Wiki,指导) |
 | ------------- |:-------------:| -----:|
 | 2.1.Volumerize Mediawiki数据备份于还原     | 2018/5/20 | ✅✅✅|
-| 2.2.Volumerize Wordpress数据备份于还原     | 2018/5/30  | |
-| 2.3.Volumerize Piwik数据备份于还原 | 2018/5/30      |  |
+| 2.2.Volumerize Wordpress数据备份于还原     | 2018/5/31  | |
+| 2.3.Volumerize Piwik数据备份于还原 | 2018/5/31      |  |
 
 WIKI:https://github.com/benkoo/TensorCloud/blob/master/Volumerize/README.md
 
