@@ -16,7 +16,7 @@
 | ------------- |:-------------:| -----:|
 | 2.1.Volumerize Mediawiki数据备份与还原     | 2018/5/20 | ✅✅✅|
 | 2.2.Volumerize Wordpress数据备份与还原     | 2018/6/04  | ✅✅✅|
-| 2.3.Volumerize Piwik数据备份与还原 | 2018/6/04      | ✅✅✅ |
+| 2.3.Volumerize Piwik数据备份与还原 | 2018/6/05      | ✅✅✅ |
 
 - [x] WIKI:https://github.com/benkoo/TensorCloud/blob/master/Volumerize/README.md
 
@@ -24,8 +24,8 @@
 
 | Docker in Docker        |   预计完成时间         |  当前进度(代码,Wiki,指导) |
 | ------------- |:-------------:| -----:|
-| 3.1.制作smartkit/tensor-cloud-dind基础镜像     | 2018/5/31 |✅✅|
-| 3.2.制作smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例     | 2018/5/31  |✅✅ |
-| 3.3.运行smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例 | 2018/5/30      |❌✅  |
+| 3.1.制作smartkit/tensor-cloud-dind基础镜像     | 2018/6/07 |✅✅|
+| 3.2.制作smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例     | 2018/6/07  |✅✅ |
+| 3.3.运行smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例 | 2018/6/07      |❌✅  |
 
 - [ ] WIKI: https://github.com/benkoo/TensorCloud/blob/master/DockerInDocker/README.md
