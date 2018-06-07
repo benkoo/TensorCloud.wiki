@@ -16,9 +16,9 @@
 | ------------- |:-------------:| -----:|
 | 2.1.Volumerize Mediawiki数据备份与还原     | 2018/5/20 | ✅✅✅|
 | 2.2.Volumerize Wordpress数据备份与还原     | 2018/6/04  | ✅✅✅|
-| 2.3.Volumerize Piwik数据备份与还原 | 2018/6/04      |  |
+| 2.3.Volumerize Piwik数据备份与还原 | 2018/6/04      | ✅✅✅ |
 
-- [ ] WIKI:https://github.com/benkoo/TensorCloud/blob/master/Volumerize/README.md
+- [x] WIKI:https://github.com/benkoo/TensorCloud/blob/master/Volumerize/README.md
 
 ## 3.基于TensorCloud的Dock in Docker案例：
 
