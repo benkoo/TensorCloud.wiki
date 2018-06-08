@@ -24,8 +24,8 @@
 
 | Docker in Docker        |   预计完成时间         |  当前进度(代码,Wiki,指导) |
 | ------------- |:-------------:| -----:|
-| 3.1.制作smartkit/tensor-cloud-dind基础镜像     | 2018/6/07 |✅✅|
-| 3.2.制作smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例     | 2018/6/07  |✅✅ |
-| 3.3.运行smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例 | 2018/6/07      |❌✅  |
+| 3.1.制作smartkit/tensor-cloud-dind基础镜像     | 2018/6/08 |✅✅✅|
+| 3.2.制作smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例     | 2018/6/08  |✅✅✅ |
+| 3.3.运行smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例 | 2018/6/08      |✅✅✅  |
 
 - [ ] WIKI: https://github.com/benkoo/TensorCloud/blob/master/DockerInDocker/README.md
