@@ -27,5 +27,6 @@
 | 3.1.制作smartkit/tensor-cloud-dind基础镜像     | 2018/6/08 |✅✅✅|
 | 3.2.制作smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例     | 2018/6/08  |✅✅✅ |
 | 3.3.运行smartkit/tensor-cloud-dind:mariadb_mediawiki微服务案例 | 2018/6/08      |✅✅✅  |
+| 3.4.运行smartkit/tensor-cloud-dind:mariadb_mediawiki_toyhouse微服务案例 | 2018/6/18      |✅✅✅  |
 
-- [ ] WIKI: https://github.com/benkoo/TensorCloud/blob/master/DockerInDocker/README.md
+- [x] WIKI: https://github.com/benkoo/TensorCloud/blob/master/DockerInDocker/README.md
